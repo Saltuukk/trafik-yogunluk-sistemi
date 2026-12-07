@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+*.pt
+*.mp4
+*.avi
+*.mov
+data/trafik_log.csv
+.DS_Store
